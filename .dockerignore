@@ -1,0 +1,7 @@
+# Ignore dependencies, build artifacts, and local env files
+node_modules
+dist
+.npm
+npm-debug.log
+.env
+.vite/

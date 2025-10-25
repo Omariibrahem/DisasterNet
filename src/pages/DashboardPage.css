@@ -1,0 +1,28 @@
+/* Make sure the app fills the whole viewport height */
+.app-layout {
+  display: flex;
+  flex-direction: column; /* Stack header on top of main content */
+  height: 100vh; /* 100% of the viewport height */
+  width: 100vw; /* 100% of the viewport width */
+  overflow: hidden; /* Don't allow scrolling at the app level */
+}
+
+/* This holds the sidebar and map */
+.main-content {
+  display: flex;
+  flex: 1; /* This makes it fill the remaining height */
+  overflow: hidden; /* Important for separate scrolling */
+}
+
+/* The map container needs to be flexible */
+.map-container {
+  flex: 1; /* This makes the map fill the remaining width */
+  height: 100%; /* Fill the height of the main-content */
+}
+/* Add this to the bottom of DashboardPage.css */
+
+.map-wrapper {
+  flex: 1; /* Take up all available space */
+  position: relative; /* This is key for positioning the toggle */
+  height: 100%;
+}

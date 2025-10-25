@@ -1,0 +1,18 @@
+/* Add this line at the top */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body,
+html,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+
+  /* Add this line */
+  font-family: "Poppins", sans-serif;
+}

@@ -1,0 +1,97 @@
+/* 1. Keyframes for the moving background */
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* 2. Keyframes for staggered fade-in */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.welcome-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  color: white;
+  text-align: center;
+
+  /* 3. The new animated background */
+  background: linear-gradient(135deg, #0f172a, #1e293b, #c9302c, #1f2a37);
+  background-size: 300% 300%;
+  animation: gradient-animation 15s ease infinite;
+}
+
+.welcome-box {
+  /* 4. The "Glassmorphism" effect */
+  background: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px); /* For Safari */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+  padding: 50px;
+  max-width: 600px;
+}
+
+.welcome-box h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+
+  /* 5. Staggered animation (0.5s) */
+  opacity: 0; /* Start hidden */
+  animation: fadeIn 0.8s ease-out 0.5s forwards;
+}
+
+.welcome-box p {
+  font-size: 1.25rem;
+  margin-bottom: 40px;
+  color: #e2e8f0; /* Lighter text */
+
+  /* 5. Staggered animation (0.8s) */
+  opacity: 0; /* Start hidden */
+  animation: fadeIn 0.8s ease-out 0.8s forwards;
+}
+
+.welcome-button {
+  background-color: #e53e3e;
+  color: white;
+  padding: 15px 35px;
+  text-decoration: none;
+  border-radius: 50px; /* Rounded pill shape */
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: all 0.3s ease;
+
+  /* 5. Staggered animation (1.1s) */
+  opacity: 0; /* Start hidden */
+  animation: fadeIn 0.8s ease-out 1.1s forwards;
+
+  /* 6. A subtle shadow for the button */
+  box-shadow: 0 4px 15px rgba(229, 62, 62, 0.3);
+}
+
+.welcome-button:hover {
+  background-color: #c53030;
+
+  /* 6. "Glow" effect on hover */
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(229, 62, 62, 0.5);
+}

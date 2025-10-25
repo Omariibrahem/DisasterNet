@@ -1,0 +1,58 @@
+.sidebar {
+  background-color: #f7f7f7; /* Light gray background */
+  border-right: 1px solid #e0e0e0; /* Subtle border */
+
+  padding: 20px;
+  width: 300px;
+  overflow-y: auto;
+  height: 100%;
+  z-index: 999;
+  box-shadow: none;
+  color: #333; /* Dark gray text */
+}
+
+.sidebar h2 {
+  margin-top: 0;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 10px;
+  color: #111; /* Black title */
+  font-weight: 600;
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar .alert-item {
+  background-color: #ffffff; /* White cards */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  /* A very light shadow for a "card" effect */
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar .alert-item:hover {
+  background-color: #fcfcfc;
+  border-color: #c9302c; /* Red border on hover */
+  transform: translateY(-2px); /* Slight lift */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08); /* More shadow on hover */
+}
+
+.sidebar .alert-item h3 {
+  margin: 0 0 5px 0;
+  font-size: 1rem;
+  color: #c9302c; /* Keep the red title */
+}
+
+.sidebar .alert-item p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #555; /* Dark gray text */
+}

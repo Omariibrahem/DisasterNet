@@ -1,0 +1,31 @@
+.filter-controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 5px; /* Adds a small space between buttons */
+}
+
+.filter-button {
+  flex: 1; /* Makes all buttons equal width */
+  padding: 10px 5px; /* Vertical padding, less horizontal */
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #333;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-button:hover {
+  background-color: #f0f0f0;
+  border-color: #999;
+}
+
+/* This is the style for the selected button */
+.filter-button.active {
+  background-color: #333; /* Dark background */
+  color: #fff; /* White text */
+  border-color: #333;
+}

@@ -1,0 +1,17 @@
+.header {
+  background-color: #ffffff; /* Clean white background */
+  color: #1a1a1a; /* Dark text */
+  padding: 10px 20px;
+  text-align: left;
+  z-index: 1000;
+
+  /* A subtle, clean bottom border */
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: none; /* No shadow */
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600; /* Bold (from Poppins) */
+}
