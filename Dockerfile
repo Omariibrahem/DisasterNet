@@ -1,10 +1,12 @@
-FROM node:18-alpine AS builder
+# --- Stage 1: Build the React App ---
+# Use an official Node.js 20 image (LTS)
+FROM node:20-alpine AS builder 
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm install
 COPY . .
 RUN npm run build
- 
+
 # --- Stage 2: Serve the App with Nginx ---
 # Use a lightweight Nginx image
 FROM nginx:1.25-alpine
